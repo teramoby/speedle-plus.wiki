@@ -1,3 +1,8 @@
-Overview
+Requirements
 
-Policy Management Console, in short PMC, is a web GUI for policy management.
+1. Authorization Policy CRDU
+2. Role Policy CRUD
+3. Role Hierarchy analysis
+4. SoD 
+5. Approval process
+6. Diagnosis
