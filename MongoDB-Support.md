@@ -12,10 +12,10 @@ MongoDB Atlas (Cloud Deployment)
 
 ## Functionalities
 
-a. all MongoDB versions mentioned in above section should be supported
-b. One should be able to create, query, update, delete SP policies and other required information with MongoDB
-c. ADS module should be notified when policy data changed in MongoDB
-d. Performance: with one million policies in MongoDB based store, all PMS operations should be able to complete in reasonable time.
+a. all MongoDB versions mentioned in above section should be supported   
+b. One should be able to create, query, update, delete SP policies and other required information with MongoDB   
+c. ADS module should be notified when policy data changed in MongoDB   
+d. Performance: with one million policies in MongoDB based store, all PMS operations should be able to complete in reasonable time.   
 
 # Reference
 MongoDB website: https://www.mongodb.com/
