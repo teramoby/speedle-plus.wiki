@@ -6,9 +6,9 @@ Currently SP (Speedle+) project supports two kinds of policy store OOTB, i.e. fi
 
 ## Support Matrix
 
-MongoDB Community Server: 4.2.7 and greater 
-MongoDB Enterprise Server: 4.2.7 and greater
-MongoDB Atlas (Cloud Deployment) 
+MongoDB Community Server: 4.2.7 and greater    
+MongoDB Enterprise Server: 4.2.7 and greater    
+MongoDB Atlas (Cloud Deployment)     
 
 ## Functionalities
 
